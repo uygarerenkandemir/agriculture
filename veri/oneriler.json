@@ -1,0 +1,327 @@
+{
+ "surum": "1",
+ "tarih": "2026-12-24",
+ "aciklama": "kosul listesindeki bütün satırlar tutmalı (ve). en_az dahil; en_cok, sınıf katmanında dahil, puan katmanında hariç; null = açık uç. Her konuda oncelik sırasına göre ilk tutan metin gösterilir; su_egim ve misir_destek ek not olarak ayrıca eklenir.",
+ "sabit_uyarilar": {
+  "tahmin": "Tahmin",
+  "gubre": "Gübre dozu için toprak analizi ve ziraat mühendisi görüşü gerekir."
+ },
+ "ek_notlar": [
+  "su_egim",
+  "misir_destek"
+ ],
+ "kayitlar": [
+  {
+   "id": "su_once",
+   "konu": "su",
+   "oncelik": 10,
+   "kosul": [
+    {
+     "katman": "gubre_durumu",
+     "en_az": 2,
+     "en_cok": 2
+    }
+   ],
+   "metin": "Su stresi olası. Gübreden önce sulamayı denetle.",
+   "toprak_analizi": false,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 4.3"
+  },
+  {
+   "id": "su_yuksek",
+   "konu": "su",
+   "oncelik": 20,
+   "kosul": [
+    {
+     "katman": "su_ihtiyaci",
+     "en_az": 60,
+     "en_cok": null
+    }
+   ],
+   "metin": "Tahmini su ihtiyacı yüksek. Önce toprağın nemine elle bak, sonra sula.",
+   "toprak_analizi": false,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 5"
+  },
+  {
+   "id": "su_orta",
+   "konu": "su",
+   "oncelik": 30,
+   "kosul": [
+    {
+     "katman": "su_ihtiyaci",
+     "en_az": 40,
+     "en_cok": 60
+    }
+   ],
+   "metin": "Tahmini su ihtiyacı orta. Olağan sulama düzenini izle.",
+   "toprak_analizi": false,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 5"
+  },
+  {
+   "id": "su_dusuk",
+   "konu": "su",
+   "oncelik": 40,
+   "kosul": [
+    {
+     "katman": "su_ihtiyaci",
+     "en_az": null,
+     "en_cok": 40
+    }
+   ],
+   "metin": "Uydudan ek su gereği görünmüyor.",
+   "toprak_analizi": false,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 5"
+  },
+  {
+   "id": "su_hasat",
+   "konu": "su",
+   "oncelik": 50,
+   "kosul": [
+    {
+     "katman": "bitki_durumu",
+     "en_az": 2,
+     "en_cok": 2
+    }
+   ],
+   "metin": "Ürün hasat edilmiş ya da olgunlaşmış görünüyor. Şu an sulama önerisi yok.",
+   "toprak_analizi": false,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 1.5"
+  },
+  {
+   "id": "su_bos",
+   "konu": "su",
+   "oncelik": 60,
+   "kosul": [
+    {
+     "katman": "bitki_durumu",
+     "en_az": 3,
+     "en_cok": 3
+    }
+   ],
+   "metin": "Burası boş ya da çok zayıf görünüyor. Sulama önerisi yok.",
+   "toprak_analizi": false,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 1.5"
+  },
+  {
+   "id": "su_egim",
+   "konu": "su",
+   "oncelik": 70,
+   "kosul": [
+    {
+     "katman": "egim",
+     "en_az": 2.86,
+     "en_cok": null
+    }
+   ],
+   "metin": "Eğim yüzde 5'in üstünde. Yüzey sulama yerine damla ya da yağmurlama düşün.",
+   "toprak_analizi": false,
+   "tur": "literatur",
+   "kaynak": "FAO, Irrigation Methods https://www.fao.org/4/S8684E/s8684e08.htm"
+  },
+  {
+   "id": "gubre_yuksek",
+   "konu": "gubre",
+   "oncelik": 10,
+   "kosul": [
+    {
+     "katman": "gubre_oncelik",
+     "en_az": 3,
+     "en_cok": 3
+    }
+   ],
+   "metin": "Azot eksikliği belirtisi güçlü. Önce burada yaprak ve toprak analizi yaptır.",
+   "toprak_analizi": true,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 4"
+  },
+  {
+   "id": "gubre_orta",
+   "konu": "gubre",
+   "oncelik": 20,
+   "kosul": [
+    {
+     "katman": "gubre_oncelik",
+     "en_az": 2,
+     "en_cok": 2
+    }
+   ],
+   "metin": "Azot eksikliği belirtisi olabilir. Zayıf ve güçlü yerden ayrı toprak örneği al.",
+   "toprak_analizi": true,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 4"
+  },
+  {
+   "id": "gubre_dusuk",
+   "konu": "gubre",
+   "oncelik": 30,
+   "kosul": [
+    {
+     "katman": "gubre_oncelik",
+     "en_az": 1,
+     "en_cok": 1
+    }
+   ],
+   "metin": "Uydudan ek azot gereği görünmüyor. Fosfor ve potasyum uydudan görülmez.",
+   "toprak_analizi": true,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 4"
+  },
+  {
+   "id": "gubre_su",
+   "konu": "gubre",
+   "oncelik": 40,
+   "kosul": [
+    {
+     "katman": "gubre_durumu",
+     "en_az": 2,
+     "en_cok": 2
+    }
+   ],
+   "metin": "Su stresi olası, bu yüzden azot sonucu gösterilmiyor.",
+   "toprak_analizi": true,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 4.3"
+  },
+  {
+   "id": "gubre_neden",
+   "konu": "gubre",
+   "oncelik": 50,
+   "kosul": [
+    {
+     "katman": "gubre_durumu",
+     "en_az": 3,
+     "en_cok": 3
+    }
+   ],
+   "metin": "Bitki zayıf ama nedeni belirsiz. Tarlaya git, bak.",
+   "toprak_analizi": true,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 4.3"
+  },
+  {
+   "id": "gubre_kapali",
+   "konu": "gubre",
+   "oncelik": 60,
+   "kosul": [
+    {
+     "katman": "gubre_durumu",
+     "en_az": 4,
+     "en_cok": 6
+    }
+   ],
+   "metin": "Bu ürün ya da dönem için azot belirtisi değerlendirilemiyor.",
+   "toprak_analizi": true,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 4"
+  },
+  {
+   "id": "urun_zayif",
+   "konu": "urun",
+   "oncelik": 10,
+   "kosul": [
+    {
+     "katman": "verim_farki",
+     "en_az": 1,
+     "en_cok": 1
+    }
+   ],
+   "metin": "Burası yıllardır emsalinden zayıf. Ürün değiştirmeden önce toprağı ve suyu incelet.",
+   "toprak_analizi": true,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 3"
+  },
+  {
+   "id": "urun_guclu",
+   "konu": "urun",
+   "oncelik": 20,
+   "kosul": [
+    {
+     "katman": "verim_farki",
+     "en_az": 3,
+     "en_cok": 3
+    }
+   ],
+   "metin": "Burası yıllardır emsalinden güçlü. Bu, verim ölçümü değildir.",
+   "toprak_analizi": false,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 3"
+  },
+  {
+   "id": "misir_damla",
+   "konu": "urun",
+   "oncelik": 30,
+   "kosul": [
+    {
+     "girdi": "urun_id",
+     "esit": "misir_dane"
+    },
+    {
+     "girdi": "damla",
+     "esit": false
+    }
+   ],
+   "metin": "Damla sulama yoksa dane mısır önerilmez. Bu havzada dane mısıra destek de ödenmez.",
+   "toprak_analizi": false,
+   "tur": "literatur",
+   "kaynak": "CB Kararı 8859, işlenmiş metin (ikincil yayın; Resmî Gazete ile denetlenecek) https://alomaliye.com/wp-content/uploads/2024/08/cumhur-karari-8859-08-09-2026.pdf"
+  },
+  {
+   "id": "misir_destek",
+   "konu": "urun",
+   "oncelik": 40,
+   "kosul": [
+    {
+     "girdi": "urun_id",
+     "esit": "misir_dane"
+    },
+    {
+     "girdi": "damla",
+     "esit": true
+    }
+   ],
+   "metin": "Dane mısır bu havzada destek almaz. Hesapta desteği 0 alındı.",
+   "toprak_analizi": false,
+   "tur": "literatur",
+   "kaynak": "CB Kararı 8859, işlenmiş metin (ikincil yayın; Resmî Gazete ile denetlenecek) https://alomaliye.com/wp-content/uploads/2024/08/cumhur-karari-8859-08-09-2026.pdf"
+  },
+  {
+   "id": "pancar_sozlesme",
+   "konu": "urun",
+   "oncelik": 50,
+   "kosul": [
+    {
+     "girdi": "urun_id",
+     "esit": "seker_pancari"
+    },
+    {
+     "girdi": "sozlesme",
+     "esit": false
+    }
+   ],
+   "metin": "Şeker pancarı sözleşmesiz ekilemez. Bu yüzden önerilmez.",
+   "toprak_analizi": false,
+   "tur": "literatur",
+   "kaynak": "7584 sayılı Kanun, RG 20.06.2026/33286 (ikincil yayın) https://alomaliye.com/2026/06/20/7584-sayili-kanun/"
+  },
+  {
+   "id": "su_yetmez",
+   "konu": "urun",
+   "oncelik": 60,
+   "kosul": [
+    {
+     "girdi": "su_yeterli",
+     "esit": false
+    }
+   ],
+   "metin": "Kullanabildiğin su bu ürünün tahmini ihtiyacından az.",
+   "toprak_analizi": false,
+   "tur": "proje_onerisi",
+   "kaynak": "yontem.md 6.3"
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "surum": "1",
+ "tarih": "2026-12-24",
+ "kaynak": "TAGEM/DSİ 2017, Türkiye'de Sulanan Bitkilerin Bitki Su Tüketimleri; Çumra. Basılı s. 9-10, 67-69, 184, 207, 219, 551-552, 563-564",
+ "kaynak_donemi": "Uzun yıllar ortalaması; yılları araştırmada okunmadı",
+ "aciklama": "1 mm = 1 m³/da. dekad 1 = 1-10 Ekim. Net ve brüt değerler rehber verisinden hesaptır (araştırma 02, 3.4). *_alt_mm: kış yağışı mevsim toplamı olarak düşülünce; yalnız tahılda.",
+ "eto_yillik_mm": 1001,
+ "yagis_yillik_mm": 314,
+ "etkili_yagis_orani": 0.8,
+ "damla_ps": 80,
+ "damla_bolen": 85,
+ "iletim_randimani": 0.98,
+ "uygulama_randimani": {
+  "tasinabilir_yagmurlama": 0.7,
+  "sabit_yagmurlama": 0.75,
+  "pivot": 0.8,
+  "yuzey_damla": 0.9,
+  "yuzeyalti_damla": 0.95
+ },
+ "dekadlar": [
+  {
+   "dekad": 1,
+   "ay": 10,
+   "sira": 1,
+   "eto_mm": 24,
+   "yagis_mm": 6
+  },
+  {
+   "dekad": 2,
+   "ay": 10,
+   "sira": 2,
+   "eto_mm": 19,
+   "yagis_mm": 10
+  },
+  {
+   "dekad": 3,
+   "ay": 10,
+   "sira": 3,
+   "eto_mm": 16,
+   "yagis_mm": 12
+  },
+  {
+   "dekad": 4,
+   "ay": 11,
+   "sira": 1,
+   "eto_mm": 12,
+   "yagis_mm": 18
+  },
+  {
+   "dekad": 5,
+   "ay": 11,
+   "sira": 2,
+   "eto_mm": 10,
+   "yagis_mm": 9
+  },
+  {
+   "dekad": 6,
+   "ay": 11,
+   "sira": 3,
+   "eto_mm": 8,
+   "yagis_mm": 11
+  },
+  {
+   "dekad": 7,
+   "ay": 12,
+   "sira": 1,
+   "eto_mm": 7,
+   "yagis_mm": 14
+  },
+  {
+   "dekad": 8,
+   "ay": 12,
+   "sira": 2,
+   "eto_mm": 7,
+   "yagis_mm": 17
+  },
+  {
+   "dekad": 9,
+   "ay": 12,
+   "sira": 3,
+   "eto_mm": 6,
+   "yagis_mm": 13
+  },
+  {
+   "dekad": 10,
+   "ay": 1,
+   "sira": 1,
+   "eto_mm": 6,
+   "yagis_mm": 12
+  },
+  {
+   "dekad": 11,
+   "ay": 1,
+   "sira": 2,
+   "eto_mm": 7,
+   "yagis_mm": 10
+  },
+  {
+   "dekad": 12,
+   "ay": 1,
+   "sira": 3,
+   "eto_mm": 8,
+   "yagis_mm": 13
+  },
+  {
+   "dekad": 13,
+   "ay": 2,
+   "sira": 1,
+   "eto_mm": 9,
+   "yagis_mm": 11
+  },
+  {
+   "dekad": 14,
+   "ay": 2,
+   "sira": 2,
+   "eto_mm": 11,
+   "yagis_mm": 10
+  },
+  {
+   "dekad": 15,
+   "ay": 2,
+   "sira": 3,
+   "eto_mm": 10,
+   "yagis_mm": 6
+  },
+  {
+   "dekad": 16,
+   "ay": 3,
+   "sira": 1,
+   "eto_mm": 16,
+   "yagis_mm": 11
+  },
+  {
+   "dekad": 17,
+   "ay": 3,
+   "sira": 2,
+   "eto_mm": 18,
+   "yagis_mm": 10
+  },
+  {
+   "dekad": 18,
+   "ay": 3,
+   "sira": 3,
+   "eto_mm": 26,
+   "yagis_mm": 10
+  },
+  {
+   "dekad": 19,
+   "ay": 4,
+   "sira": 1,
+   "eto_mm": 28,
+   "yagis_mm": 11
+  },
+  {
+   "dekad": 20,
+   "ay": 4,
+   "sira": 2,
+   "eto_mm": 33,
+   "yagis_mm": 13
+  },
+  {
+   "dekad": 21,
+   "ay": 4,
+   "sira": 3,
+   "eto_mm": 34,
+   "yagis_mm": 12
+  },
+  {
+   "dekad": 22,
+   "ay": 5,
+   "sira": 1,
+   "eto_mm": 37,
+   "yagis_mm": 11
+  },
+  {
+   "dekad": 23,
+   "ay": 5,
+   "sira": 2,
+   "eto_mm": 42,
+   "yagis_mm": 10
+  },
+  {
+   "dekad": 24,
+   "ay": 5,
+   "sira": 3,
+   "eto_mm": 48,
+   "yagis_mm": 14
+  },
+  {
+   "dekad": 25,
+   "ay": 6,
+   "sira": 1,
+   "eto_mm": 46,
+   "yagis_mm": 11
+  },
+  {
+   "dekad": 26,
+   "ay": 6,
+   "sira": 2,
+   "eto_mm": 51,
+   "yagis_mm": 5
+  },
+  {
+   "dekad": 27,
+   "ay": 6,
+   "sira": 3,
+   "eto_mm": 52,
+   "yagis_mm": 3
+  },
+  {
+   "dekad": 28,
+   "ay": 7,
+   "sira": 1,
+   "eto_mm": 55,
+   "yagis_mm": 3
+  },
+  {
+   "dekad": 29,
+   "ay": 7,
+   "sira": 2,
+   "eto_mm": 55,
+   "yagis_mm": 2
+  },
+  {
+   "dekad": 30,
+   "ay": 7,
+   "sira": 3,
+   "eto_mm": 58,
+   "yagis_mm": 1
+  },
+  {
+   "dekad": 31,
+   "ay": 8,
+   "sira": 1,
+   "eto_mm": 50,
+   "yagis_mm": 0
+  },
+  {
+   "dekad": 32,
+   "ay": 8,
+   "sira": 2,
+   "eto_mm": 46,
+   "yagis_mm": 2
+  },
+  {
+   "dekad": 33,
+   "ay": 8,
+   "sira": 3,
+   "eto_mm": 47,
+   "yagis_mm": 1
+  },
+  {
+   "dekad": 34,
+   "ay": 9,
+   "sira": 1,
+   "eto_mm": 38,
+   "yagis_mm": 2
+  },
+  {
+   "dekad": 35,
+   "ay": 9,
+   "sira": 2,
+   "eto_mm": 34,
+   "yagis_mm": 3
+  },
+  {
+   "dekad": 36,
+   "ay": 9,
+   "sira": 3,
+   "eto_mm": 28,
+   "yagis_mm": 4
+  }
+ ],
+ "urunler": [
+  {
+   "urun_id": "bugday",
+   "ekim_dekadi": 1,
+   "donem_gun": [
+    30,
+    170,
+    40,
+    30
+   ],
+   "kc_baslangic": 0.53,
+   "kc_orta": 1.14,
+   "kc_son": 0.24,
+   "etc_mevsim_mm": 502,
+   "net_yagmurlama_mm": 317,
+   "brut_pivot_mm": 404,
+   "net_damla_mm": 291,
+   "brut_yuzey_damla_mm": 330,
+   "brut_pivot_alt_mm": 346,
+   "brut_yuzey_damla_alt_mm": 274
+  },
+  {
+   "urun_id": "arpa",
+   "ekim_dekadi": 1,
+   "donem_gun": [
+    30,
+    170,
+    35,
+    20
+   ],
+   "kc_baslangic": 0.53,
+   "kc_orta": 1.14,
+   "kc_son": 0.23,
+   "etc_mevsim_mm": 440,
+   "net_yagmurlama_mm": 258,
+   "brut_pivot_mm": 329,
+   "net_damla_mm": 236,
+   "brut_yuzey_damla_mm": 268,
+   "brut_pivot_alt_mm": 269,
+   "brut_yuzey_damla_alt_mm": 210
+  },
+  {
+   "urun_id": "misir_dane",
+   "ekim_dekadi": 22,
+   "donem_gun": [
+    30,
+    40,
+    50,
+    40
+   ],
+   "kc_baslangic": 0.3,
+   "kc_orta": 1.2,
+   "kc_son": 0.33,
+   "etc_mevsim_mm": 604,
+   "net_yagmurlama_mm": 542,
+   "brut_pivot_mm": 691,
+   "net_damla_mm": 506,
+   "brut_yuzey_damla_mm": 574,
+   "brut_pivot_alt_mm": null,
+   "brut_yuzey_damla_alt_mm": null
+  },
+  {
+   "urun_id": "aycicegi",
+   "ekim_dekadi": 21,
+   "donem_gun": [
+    25,
+    30,
+    60,
+    30
+   ],
+   "kc_baslangic": 0.34,
+   "kc_orta": 1.15,
+   "kc_son": 0.34,
+   "etc_mevsim_mm": 592,
+   "net_yagmurlama_mm": 533,
+   "brut_pivot_mm": 679,
+   "net_damla_mm": 498,
+   "brut_yuzey_damla_mm": 565,
+   "brut_pivot_alt_mm": null,
+   "brut_yuzey_damla_alt_mm": null
+  },
+  {
+   "urun_id": "seker_pancari",
+   "ekim_dekadi": 19,
+   "donem_gun": [
+    30,
+    50,
+    70,
+    35
+   ],
+   "kc_baslangic": 0.34,
+   "kc_orta": 1.2,
+   "kc_son": 0.69,
+   "etc_mevsim_mm": 732,
+   "net_yagmurlama_mm": 646,
+   "brut_pivot_mm": 823,
+   "net_damla_mm": 603,
+   "brut_yuzey_damla_mm": 683,
+   "brut_pivot_alt_mm": null,
+   "brut_yuzey_damla_alt_mm": null
+  }
+ ],
+ "eto_duzeltme": {
+  "durum": "kapali",
+  "aylik_oran": null,
+  "aciklama": "yontem.md 5.4: ERA5 uzun yıl ortalaması hesaplanmadan açılmaz"
+ }
+}

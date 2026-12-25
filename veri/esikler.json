@@ -1,0 +1,2118 @@
+{
+ "surum": "2",
+ "tarih": "2026-12-24",
+ "aciklama": "Aralık: alt dahil, üst hariç; null = açık uç. referans_egri stres sınırı değildir, ±0,03 yalnız okuma hatasıdır. Beklenen aralık emsal.json dosyasından gelir (yontem.md 8.3).",
+ "parametreler": {
+  "altlik_hedef_gun": {
+   "deger": "08-01",
+   "birim": "AA-GG",
+   "tur": "proje_onerisi",
+   "kaynak": "Karapınar 2019 eğrisinden hesap: mısır-pancar farkı 1 Ağustos'ta 0,04, 7 Temmuz'da 0,18. Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "yontem_bolumu": "1.1",
+   "gercek_veride_olculecek": true
+  },
+  "altlik_pencere": {
+   "deger": [
+    "07-25",
+    "08-13"
+   ],
+   "birim": "AA-GG",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "1.1",
+   "gercek_veride_olculecek": true
+  },
+  "altlik_yedek_pencereler": {
+   "deger": [
+    [
+     "08-14",
+     "08-20"
+    ],
+    [
+     "07-15",
+     "07-24"
+    ]
+   ],
+   "birim": "AA-GG",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "1.1",
+   "gercek_veride_olculecek": false
+  },
+  "altlik_en_cok_bulut": {
+   "deger": 1,
+   "birim": "%",
+   "tur": "proje_onerisi",
+   "kaynak": "PLAN.md bölüm 6",
+   "yontem_bolumu": "1.1",
+   "gercek_veride_olculecek": false
+  },
+  "sg_pencere": {
+   "deger": 7,
+   "birim": "dekad",
+   "tur": "literatur",
+   "kaynak": "Sáenz vd. 2024 https://mdpi.com/2072-4292/16/16/2980",
+   "yontem_bolumu": "0",
+   "gercek_veride_olculecek": false
+  },
+  "sg_derece": {
+   "deger": 2,
+   "birim": "",
+   "tur": "literatur",
+   "kaynak": "Sáenz vd. 2024 https://mdpi.com/2072-4292/16/16/2980",
+   "yontem_bolumu": "0",
+   "gercek_veride_olculecek": false
+  },
+  "en_cok_bos_dekad": {
+   "deger": 2,
+   "birim": "dekad",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "0",
+   "gercek_veride_olculecek": false
+  },
+  "maske_en_az_alt_hucre": {
+   "deger": 3,
+   "birim": "4 hücrede adet",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "1.3",
+   "gercek_veride_olculecek": true
+  },
+  "maske_ek_tarim_tepe": {
+   "deger": 0.6,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "1.3",
+   "gercek_veride_olculecek": true
+  },
+  "kenar_en_az_farkli_komsu": {
+   "deger": 2,
+   "birim": "8 komşuda adet",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "1.4",
+   "gercek_veride_olculecek": false
+  },
+  "serit_kapama_pencere": {
+   "deger": 3,
+   "birim": "hücre",
+   "tur": "proje_onerisi",
+   "kaynak": "Çumra 2026 ölçümü, docs/arastirma/05-gercek-veri-sinamasi.md. 60 m'den ince çukur",
+   "yontem_bolumu": "1.4a",
+   "gercek_veride_olculecek": false
+  },
+  "serit_en_az_uzunluk": {
+   "deger": 5,
+   "birim": "hücre",
+   "tur": "proje_onerisi",
+   "kaynak": "Çumra 2026 ölçümü, docs/arastirma/05-gercek-veri-sinamasi.md. 80 m'ye kadar tek leke korunur",
+   "yontem_bolumu": "1.4a",
+   "gercek_veride_olculecek": false
+  },
+  "halka_pencere": {
+   "deger": 5,
+   "birim": "hücre",
+   "tur": "proje_onerisi",
+   "kaynak": "Çumra 2026 ölçümü, docs/arastirma/05-gercek-veri-sinamasi.md. ",
+   "yontem_bolumu": "1.4a",
+   "gercek_veride_olculecek": false
+  },
+  "halka_en_az_ic_hucre": {
+   "deger": 3,
+   "birim": "adet",
+   "tur": "proje_onerisi",
+   "kaynak": "Çumra 2026 ölçümü, docs/arastirma/05-gercek-veri-sinamasi.md. ",
+   "yontem_bolumu": "1.4a",
+   "gercek_veride_olculecek": false
+  },
+  "yesil_gecis_ndvi": {
+   "deger": 0.4,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "1.5",
+   "gercek_veride_olculecek": true
+  },
+  "cevre_pencere": {
+   "deger": 9,
+   "birim": "hücre",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "1.5",
+   "gercek_veride_olculecek": true
+  },
+  "yeni_gelisen_dekad": {
+   "deger": 2,
+   "birim": "dekad",
+   "tur": "proje_onerisi",
+   "kaynak": "Karapınar eğrisinde 0,40 geçişinden tam örtüye yaklaşık 20 gün. Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "yontem_bolumu": "1.5",
+   "gercek_veride_olculecek": false
+  },
+  "ciplak_toprak_ndvi": {
+   "deger": 0.25,
+   "birim": "NDVI",
+   "tur": "literatur",
+   "kaynak": "Dvorakova vd. 2021, Belçika https://doi.org/10.3390/rs13091791",
+   "yontem_bolumu": "1.5",
+   "gercek_veride_olculecek": false
+  },
+  "olgunlasma_baslangici": {
+   "deger": {
+    "kislik_tahil": "06-01",
+    "erken_yazlik": "08-10",
+    "gec_yazlik": "09-01"
+   },
+   "birim": "AA-GG",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "1.5",
+   "gercek_veride_olculecek": true
+  },
+  "blok_hucre": {
+   "deger": 25,
+   "birim": "hücre (500 m)",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "1.6",
+   "gercek_veride_olculecek": false
+  },
+  "blok_en_az_hucre": {
+   "deger": 25,
+   "birim": "hücre (1 ha)",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "1.6",
+   "gercek_veride_olculecek": false
+  },
+  "en_az_dolu_blok": {
+   "deger": 30,
+   "birim": "blok",
+   "tur": "proje_onerisi",
+   "kaynak": "01 numaralı araştırma 3.8, 30 benzer parsel kuralının uyarlaması",
+   "yontem_bolumu": "1.6",
+   "gercek_veride_olculecek": true
+  },
+  "emsal_en_cok_genisleme": {
+   "deger": 2,
+   "birim": "dekad",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "1.6",
+   "gercek_veride_olculecek": false
+  },
+  "alt_grup_saglam_ndvi": {
+   "deger": 0.8,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "Çumra 2026 ölçümü, docs/arastirma/05-gercek-veri-sinamasi.md. Altında B6 sınıfı çevresiyle uyuşmuyor (%97 yerine %87 ve daha az)",
+   "yontem_bolumu": "1.6a",
+   "gercek_veride_olculecek": false
+  },
+  "alt_grup_en_az_eta": {
+   "deger": 0.75,
+   "birim": "",
+   "tur": "proje_onerisi",
+   "kaynak": "Çumra 2026 ölçümü, docs/arastirma/05-gercek-veri-sinamasi.md. iki_tepe_ayrim ile aynı ölçüt",
+   "yontem_bolumu": "1.6a",
+   "gercek_veride_olculecek": false
+  },
+  "alt_grup_en_az_pay": {
+   "deger": 0.2,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "Çumra 2026 ölçümü, docs/arastirma/05-gercek-veri-sinamasi.md. iki_tepe_en_az_pay ile aynı ölçüt",
+   "yontem_bolumu": "1.6a",
+   "gercek_veride_olculecek": false
+  },
+  "alt_grup_eylul_dekadi": {
+   "deger": 35,
+   "birim": "dekad",
+   "tur": "proje_onerisi",
+   "kaynak": "Çumra 2026 ölçümü, docs/arastirma/05-gercek-veri-sinamasi.md. 11-20 Eylül; açık yeşil hücrelerde eta 0,865",
+   "yontem_bolumu": "1.6a",
+   "gercek_veride_olculecek": false
+  },
+  "alt_grup_komsu_en_az": {
+   "deger": 9,
+   "birim": "adet",
+   "tur": "proje_onerisi",
+   "kaynak": "Çumra 2026 ölçümü, docs/arastirma/05-gercek-veri-sinamasi.md. 9 x 9 penceredeki sağlam hücre",
+   "yontem_bolumu": "1.6a",
+   "gercek_veride_olculecek": false
+  },
+  "alt_grup_komsu_payi": {
+   "deger": 0.7,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md; bolge_baskin_grup_payi ile aynı",
+   "yontem_bolumu": "1.6a",
+   "gercek_veride_olculecek": false
+  },
+  "fark_yok_ndvi": {
+   "deger": 0.05,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "Tarla içi saçılım 0,014-0,053. Narin vd. 2021, Tokat 2019 https://doi.org/10.13002/jafag4681",
+   "yontem_bolumu": "1.7",
+   "gercek_veride_olculecek": true
+  },
+  "fark_yok_ndmi": {
+   "deger": null,
+   "birim": "NDMI",
+   "tur": "proje_onerisi",
+   "kaynak": "Kaynak yok. Ölçülene kadar: fark_yok_ndvi x IQR(NDMI)/IQR(NDVI)",
+   "yontem_bolumu": "1.7",
+   "gercek_veride_olculecek": true
+  },
+  "puan_sinirlari": {
+   "deger": [
+    10,
+    40,
+    60,
+    90
+   ],
+   "birim": "puan",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "1.8",
+   "gercek_veride_olculecek": false
+  },
+  "gosterge_ortak_emsal_payi": {
+   "deger": 0.7,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md; bolge_baskin_grup_payi ile aynı",
+   "yontem_bolumu": "8.6",
+   "gercek_veride_olculecek": false
+  },
+  "bos_tepe_ndvi": {
+   "deger": 0.3,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "Dayanağı tek nadas parseli, 0,27. Yaşar, Yağcı 2023, Yozgat 2021 https://doi.org/10.29128/geomatik.1210252",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": true
+  },
+  "ekili_tepe_ndvi": {
+   "deger": 0.4,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.3",
+   "gercek_veride_olculecek": true
+  },
+  "grup_en_az_gozlem": {
+   "deger": 12,
+   "birim": "dekad",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": false
+  },
+  "bicim_dusus": {
+   "deger": 0.2,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": true
+  },
+  "bicim_en_az": {
+   "deger": 2,
+   "birim": "adet",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": true
+  },
+  "bicim_yukselis_dekad": {
+   "deger": 4,
+   "birim": "dekad",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": true
+  },
+  "ilk_en_az": {
+   "deger": 0.3,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": true
+  },
+  "temdip_en_cok": {
+   "deger": 0.3,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": true
+  },
+  "ikinci_urun_en_az": {
+   "deger": 0.5,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": true
+  },
+  "may_en_cok": {
+   "deger": 0.3,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": true
+  },
+  "yaz_en_az": {
+   "deger": 0.5,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": true
+  },
+  "eyl_erken_en_cok": {
+   "deger": 0.3,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": true
+  },
+  "eyl_gec_en_az": {
+   "deger": 0.45,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": true
+  },
+  "komsu_grup_payi": {
+   "deger": 0.5,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "2.2",
+   "gercek_veride_olculecek": true
+  },
+  "verim_farki_pencere_kislik": {
+   "deger": [
+    "04-20",
+    "05-25"
+   ],
+   "birim": "AA-GG",
+   "tur": "proje_onerisi",
+   "kaynak": "01 numaralı araştırma 4.7",
+   "yontem_bolumu": "3",
+   "gercek_veride_olculecek": false
+  },
+  "verim_farki_pencere_yazlik": {
+   "deger": [
+    "07-25",
+    "08-31"
+   ],
+   "birim": "AA-GG",
+   "tur": "proje_onerisi",
+   "kaynak": "Üç yazlık ürünün Karapınar zirveleri bu pencerede 0,69-0,74. Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "yontem_bolumu": "3",
+   "gercek_veride_olculecek": true
+  },
+  "verim_farki_en_az_sezon": {
+   "deger": 6,
+   "birim": "sezon",
+   "tur": "literatur",
+   "kaynak": "\"5'ten fazla geçerli yıl\". Halabuk vd. 2026, Slovakya https://stateo26.esa.int/iframe-agenda/files/ID_315.pdf",
+   "yontem_bolumu": "3",
+   "gercek_veride_olculecek": false
+  },
+  "verim_farki_en_az_gozlem": {
+   "deger": 2,
+   "birim": "pencerede gözlem",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "3",
+   "gercek_veride_olculecek": false
+  },
+  "verim_farki_kararli_oran": {
+   "deger": 0.75,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "3",
+   "gercek_veride_olculecek": true
+  },
+  "azot_pencere_kislik_tahil": {
+   "deger": [
+    "04-15",
+    "05-10"
+   ],
+   "birim": "AA-GG",
+   "tur": "proje_onerisi",
+   "kaynak": "Sapa kalkma; Konya tarihi kardeşlenmenin Nisan ilk yarısında oluşundan çıkarıldı. Ünal vd. 2020 https://doi.org/10.46592/turkager.2020.v01i02.013",
+   "yontem_bolumu": "4",
+   "gercek_veride_olculecek": true
+  },
+  "azot_pencere_gec_yazlik": {
+   "deger": [
+    "06-10",
+    "06-30"
+   ],
+   "birim": "AA-GG",
+   "tur": "proje_onerisi",
+   "kaynak": "Pancarda izlenebilen dönem Mayıs sonu-Haziran. Dedeoğlu 2020, Çumra şeker pancarı https://doi.org/10.33409/tbbbd.757448",
+   "yontem_bolumu": "4",
+   "gercek_veride_olculecek": true
+  },
+  "azot_pencere_erken_yazlik": {
+   "deger": null,
+   "birim": "AA-GG",
+   "tur": "proje_onerisi",
+   "kaynak": "Ayçiçeği için kaynak bulunamadı; katman kapalı",
+   "yontem_bolumu": "4",
+   "gercek_veride_olculecek": false
+  },
+  "azot_en_az_ndvi": {
+   "deger": 0.4,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "4",
+   "gercek_veride_olculecek": true
+  },
+  "azot_ndvi_dilim": {
+   "deger": 0.05,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "4",
+   "gercek_veride_olculecek": false
+  },
+  "azot_sinirlari": {
+   "deger": [
+    10,
+    40
+   ],
+   "birim": "yüzdelik",
+   "tur": "proje_onerisi",
+   "kaynak": "01 numaralı araştırma 3.8",
+   "yontem_bolumu": "4",
+   "gercek_veride_olculecek": false
+  },
+  "fark_yok_ndre": {
+   "deger": null,
+   "birim": "NDRE",
+   "tur": "proje_onerisi",
+   "kaynak": "Kaynak yok. Ölçülene kadar: fark_yok_ndvi x IQR(NDRE)/IQR(NDVI)",
+   "yontem_bolumu": "4",
+   "gercek_veride_olculecek": true
+  },
+  "lst_sicak_fark": {
+   "deger": 1.9,
+   "birim": "K",
+   "tur": "literatur",
+   "kaynak": "Landsat 8 yüzey sıcaklığı ürününün saçılımı; stres eşiği değildir. Galve vd. 2022, Barrax https://doi.org/10.3390/rs14081843",
+   "yontem_bolumu": "4",
+   "gercek_veride_olculecek": false
+  },
+  "su_kuruluk_payi": {
+   "deger": 0.5,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "5",
+   "gercek_veride_olculecek": true
+  },
+  "su_sinirlari": {
+   "deger": [
+    20,
+    40,
+    60,
+    80
+   ],
+   "birim": "puan",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md 5.2, kapalı katman. Sınırdaki değer ortaya yakın sınıfa: 20 -> 2, 40 -> 3, 60 -> 3, 80 -> 4",
+   "yontem_bolumu": "5",
+   "gercek_veride_olculecek": false
+  },
+  "era5_oran_araligi": {
+   "deger": [
+    0.8,
+    1.2
+   ],
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "5.4",
+   "gercek_veride_olculecek": false
+  },
+  "uygunluk_ph_tabani": {
+   "deger": 50,
+   "birim": "puan",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "6.1",
+   "gercek_veride_olculecek": false
+  },
+  "egim_yuzey_sulama": {
+   "deger": 5,
+   "birim": "%",
+   "tur": "literatur",
+   "kaynak": "Killi toprakta uzun tava üst sınırı. FAO, Irrigation Methods https://www.fao.org/4/S8684E/s8684e08.htm",
+   "yontem_bolumu": "6.1",
+   "gercek_veride_olculecek": false
+  },
+  "uygunluk_en_az_fark": {
+   "deger": 10,
+   "birim": "puan",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "6.1",
+   "gercek_veride_olculecek": true
+  },
+  "guven_sinirlari": {
+   "deger": {
+    "orta": 5,
+    "yuksek": 8
+   },
+   "birim": "toplam puan",
+   "tur": "proje_onerisi",
+   "kaynak": "01 numaralı araştırma 4.9",
+   "yontem_bolumu": "7",
+   "gercek_veride_olculecek": false
+  },
+  "bolge_en_az_hucre": {
+   "deger": 9,
+   "birim": "hücre",
+   "tur": "proje_onerisi",
+   "kaynak": "100 m x 100 m karenin 20 m içindeki hücre sayısı",
+   "yontem_bolumu": "8.1",
+   "gercek_veride_olculecek": false
+  },
+  "bolge_yuzdelik_en_az_hucre": {
+   "deger": 25,
+   "birim": "hücre",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "8.1",
+   "gercek_veride_olculecek": false
+  },
+  "iki_tepe_ayrim": {
+   "deger": 0.75,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "Düz (tekdüze) dağılımın kuramsal değeri 0,75; normal dağılımınki 0,64",
+   "yontem_bolumu": "8.2",
+   "gercek_veride_olculecek": true
+  },
+  "iki_tepe_en_az_fark": {
+   "deger": 0.15,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "3 x fark_yok_ndvi",
+   "yontem_bolumu": "8.2",
+   "gercek_veride_olculecek": true
+  },
+  "iki_tepe_en_az_pay": {
+   "deger": 0.2,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "8.2",
+   "gercek_veride_olculecek": true
+  },
+  "bolge_baskin_grup_payi": {
+   "deger": 0.7,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "8.1",
+   "gercek_veride_olculecek": false
+  },
+  "bolge_en_az_puanli_oran": {
+   "deger": 0.5,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md",
+   "yontem_bolumu": "8.1",
+   "gercek_veride_olculecek": false
+  },
+  "canli_anahtar_payi": {
+   "deger": 1,
+   "birim": "dekad",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/arastirma/07-egri-benzerligi-sinamasi.md",
+   "yontem_bolumu": "11.3",
+   "gercek_veride_olculecek": false
+  },
+  "canli_en_az_genlik": {
+   "deger": 0.2,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/arastirma/07-egri-benzerligi-sinamasi.md. Düz eğride zirve günü belirsiz",
+   "yontem_bolumu": "11.2",
+   "gercek_veride_olculecek": true
+  },
+  "canli_kenar_egri_farki": {
+   "deger": 0.15,
+   "birim": "0-1 ölçekli eğri farkı",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/arastirma/07-egri-benzerligi-sinamasi.md",
+   "yontem_bolumu": "11.2",
+   "gercek_veride_olculecek": true
+  },
+  "canli_kenar_en_az_genlik": {
+   "deger": 0.05,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/arastirma/07-egri-benzerligi-sinamasi.md deneme kodu; fark_yok_ndvi ile aynı",
+   "yontem_bolumu": "11.2",
+   "gercek_veride_olculecek": true
+  },
+  "canli_iki_donem_payi": {
+   "deger": 0.5,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md; bolge_en_az_puanli_oran ile aynı",
+   "yontem_bolumu": "11.5",
+   "gercek_veride_olculecek": true
+  },
+  "canli_agac_payi": {
+   "deger": 0.5,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md; bolge_en_az_puanli_oran ile aynı",
+   "yontem_bolumu": "11.7",
+   "gercek_veride_olculecek": true
+  },
+  "canli_cevre_payi": {
+   "deger": 0.3333,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/arastirma/07-egri-benzerligi-sinamasi.md",
+   "yontem_bolumu": "11.3",
+   "gercek_veride_olculecek": true
+  },
+  "canli_ikinci_tepe_ndvi": {
+   "deger": 0.4,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md; ekili_tepe_ndvi ile aynı",
+   "yontem_bolumu": "11.5",
+   "gercek_veride_olculecek": true
+  },
+  "canli_ikinci_cukur": {
+   "deger": 0.2,
+   "birim": "NDVI",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md; bicim_dusus ile aynı",
+   "yontem_bolumu": "11.5",
+   "gercek_veride_olculecek": true
+  },
+  "canli_iki_bitki_dekad": {
+   "deger": 3,
+   "birim": "dekad",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/arastirma/11-bolge-denemeleri.md bulgu 2",
+   "yontem_bolumu": "11.4",
+   "gercek_veride_olculecek": true
+  },
+  "canli_en_az_kullanilan": {
+   "deger": 0.25,
+   "birim": "oran",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/arastirma/11-bolge-denemeleri.md bulgu 3",
+   "yontem_bolumu": "11.4",
+   "gercek_veride_olculecek": true
+  },
+  "canli_yeter_dolu": {
+   "deger": 98,
+   "birim": "%",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/arastirma/06-gidilen-yerde-analiz.md bölüm 3",
+   "yontem_bolumu": "11.1",
+   "gercek_veride_olculecek": true
+  },
+  "canli_en_az_kazanc": {
+   "deger": 1,
+   "birim": "%",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/arastirma/06-gidilen-yerde-analiz.md bölüm 3",
+   "yontem_bolumu": "11.1",
+   "gercek_veride_olculecek": true
+  },
+  "canli_cevre_en_cok_bulut": {
+   "deger": 20,
+   "birim": "%",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/arastirma/06-gidilen-yerde-analiz.md bölüm 3",
+   "yontem_bolumu": "11.1",
+   "gercek_veride_olculecek": true
+  },
+  "canli_tarla_yeter_dolu": {
+   "deger": 50,
+   "birim": "%",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md 11.1; grafikte nokta da bu payla çıkar (8.5)",
+   "yontem_bolumu": "11.1",
+   "gercek_veride_olculecek": true
+  },
+  "canli_kayma_siniri": {
+   "deger": 1000,
+   "birim": "ham yansıma",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/arastirma/09-karadeniz-dikili-tarim.md 3.1. Kaydırma dursaydı en karanlık bitkili hücre bile bunun üstünde olurdu",
+   "yontem_bolumu": "11.1",
+   "gercek_veride_olculecek": false
+  },
+  "canli_kayma_yuzdelik": {
+   "deger": 2,
+   "birim": "%",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/arastirma/09-karadeniz-dikili-tarim.md 3.1. Bitkili hücrelerin (SCL 4) kırmızı bandında",
+   "yontem_bolumu": "11.1",
+   "gercek_veride_olculecek": false
+  },
+  "canli_kayma_en_az_hucre": {
+   "deger": 1000,
+   "birim": "hücre",
+   "tur": "proje_onerisi",
+   "kaynak": "docs/yontem.md 11.1. Azında en düşük %2 yirmi hücrenin altına iner",
+   "yontem_bolumu": "11.1",
+   "gercek_veride_olculecek": true
+  }
+ },
+ "kayitlar": [
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "05-05",
+   "donem_bitis": "05-05",
+   "alt": 0.72,
+   "ust": 0.78,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "05-15",
+   "donem_bitis": "05-15",
+   "alt": 0.76,
+   "ust": 0.82,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "05-30",
+   "donem_bitis": "05-30",
+   "alt": 0.55,
+   "ust": 0.61,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "06-09",
+   "donem_bitis": "06-09",
+   "alt": 0.43,
+   "ust": 0.49,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "06-19",
+   "donem_bitis": "06-19",
+   "alt": 0.32,
+   "ust": 0.38,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "06-29",
+   "donem_bitis": "06-29",
+   "alt": 0.23,
+   "ust": 0.29,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "07-07",
+   "donem_bitis": "07-07",
+   "alt": 0.19,
+   "ust": 0.25,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "07-19",
+   "donem_bitis": "07-19",
+   "alt": 0.17,
+   "ust": 0.23,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "08-01",
+   "donem_bitis": "08-01",
+   "alt": 0.17,
+   "ust": 0.23,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "08-13",
+   "donem_bitis": "08-13",
+   "alt": 0.11,
+   "ust": 0.17,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "08-28",
+   "donem_bitis": "08-28",
+   "alt": 0.11,
+   "ust": 0.17,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "09-07",
+   "donem_bitis": "09-07",
+   "alt": 0.12,
+   "ust": 0.18,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "09-17",
+   "donem_bitis": "09-17",
+   "alt": 0.11,
+   "ust": 0.17,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "10-02",
+   "donem_bitis": "10-02",
+   "alt": 0.09,
+   "ust": 0.15,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": "10-20",
+   "donem_bitis": "10-20",
+   "alt": 0.09,
+   "ust": 0.15,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "05-05",
+   "donem_bitis": "05-05",
+   "alt": 0.72,
+   "ust": 0.78,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "05-15",
+   "donem_bitis": "05-15",
+   "alt": 0.76,
+   "ust": 0.82,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "05-30",
+   "donem_bitis": "05-30",
+   "alt": 0.55,
+   "ust": 0.61,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "06-09",
+   "donem_bitis": "06-09",
+   "alt": 0.43,
+   "ust": 0.49,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "06-19",
+   "donem_bitis": "06-19",
+   "alt": 0.32,
+   "ust": 0.38,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "06-29",
+   "donem_bitis": "06-29",
+   "alt": 0.23,
+   "ust": 0.29,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "07-07",
+   "donem_bitis": "07-07",
+   "alt": 0.19,
+   "ust": 0.25,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "07-19",
+   "donem_bitis": "07-19",
+   "alt": 0.17,
+   "ust": 0.23,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "08-01",
+   "donem_bitis": "08-01",
+   "alt": 0.17,
+   "ust": 0.23,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "08-13",
+   "donem_bitis": "08-13",
+   "alt": 0.11,
+   "ust": 0.17,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "08-28",
+   "donem_bitis": "08-28",
+   "alt": 0.11,
+   "ust": 0.17,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "09-07",
+   "donem_bitis": "09-07",
+   "alt": 0.12,
+   "ust": 0.18,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "09-17",
+   "donem_bitis": "09-17",
+   "alt": 0.11,
+   "ust": 0.17,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "10-02",
+   "donem_bitis": "10-02",
+   "alt": 0.09,
+   "ust": 0.15,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": "10-20",
+   "donem_bitis": "10-20",
+   "alt": 0.09,
+   "ust": 0.15,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "05-05",
+   "donem_bitis": "05-05",
+   "alt": 0.06,
+   "ust": 0.12,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "05-15",
+   "donem_bitis": "05-15",
+   "alt": 0.05,
+   "ust": 0.11,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "05-30",
+   "donem_bitis": "05-30",
+   "alt": 0.08,
+   "ust": 0.14,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "06-09",
+   "donem_bitis": "06-09",
+   "alt": 0.2,
+   "ust": 0.26,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "06-19",
+   "donem_bitis": "06-19",
+   "alt": 0.39,
+   "ust": 0.45,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "06-29",
+   "donem_bitis": "06-29",
+   "alt": 0.57,
+   "ust": 0.63,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "07-07",
+   "donem_bitis": "07-07",
+   "alt": 0.63,
+   "ust": 0.69,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "07-19",
+   "donem_bitis": "07-19",
+   "alt": 0.63,
+   "ust": 0.69,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "08-01",
+   "donem_bitis": "08-01",
+   "alt": 0.6,
+   "ust": 0.66,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "08-13",
+   "donem_bitis": "08-13",
+   "alt": 0.71,
+   "ust": 0.77,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "08-28",
+   "donem_bitis": "08-28",
+   "alt": 0.69,
+   "ust": 0.75,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "09-07",
+   "donem_bitis": "09-07",
+   "alt": 0.68,
+   "ust": 0.74,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "09-17",
+   "donem_bitis": "09-17",
+   "alt": 0.55,
+   "ust": 0.61,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "10-02",
+   "donem_bitis": "10-02",
+   "alt": 0.29,
+   "ust": 0.35,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "10-20",
+   "donem_bitis": "10-20",
+   "alt": 0.19,
+   "ust": 0.25,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "05-05",
+   "donem_bitis": "05-05",
+   "alt": 0.09,
+   "ust": 0.15,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "05-15",
+   "donem_bitis": "05-15",
+   "alt": 0.06,
+   "ust": 0.12,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "05-30",
+   "donem_bitis": "05-30",
+   "alt": 0.11,
+   "ust": 0.17,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "06-09",
+   "donem_bitis": "06-09",
+   "alt": 0.25,
+   "ust": 0.31,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "06-19",
+   "donem_bitis": "06-19",
+   "alt": 0.52,
+   "ust": 0.58,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "06-29",
+   "donem_bitis": "06-29",
+   "alt": 0.79,
+   "ust": 0.85,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "07-07",
+   "donem_bitis": "07-07",
+   "alt": 0.87,
+   "ust": 0.93,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "07-19",
+   "donem_bitis": "07-19",
+   "alt": 0.8,
+   "ust": 0.86,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "08-01",
+   "donem_bitis": "08-01",
+   "alt": 0.66,
+   "ust": 0.72,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "08-13",
+   "donem_bitis": "08-13",
+   "alt": 0.6,
+   "ust": 0.66,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "08-28",
+   "donem_bitis": "08-28",
+   "alt": 0.3,
+   "ust": 0.36,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "09-07",
+   "donem_bitis": "09-07",
+   "alt": 0.11,
+   "ust": 0.17,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "09-17",
+   "donem_bitis": "09-17",
+   "alt": 0.07,
+   "ust": 0.13,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "10-02",
+   "donem_bitis": "10-02",
+   "alt": 0.05,
+   "ust": 0.11,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "10-20",
+   "donem_bitis": "10-20",
+   "alt": 0.05,
+   "ust": 0.11,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "05-05",
+   "donem_bitis": "05-05",
+   "alt": 0.08,
+   "ust": 0.14,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "05-15",
+   "donem_bitis": "05-15",
+   "alt": 0.09,
+   "ust": 0.15,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "05-30",
+   "donem_bitis": "05-30",
+   "alt": 0.11,
+   "ust": 0.17,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "06-09",
+   "donem_bitis": "06-09",
+   "alt": 0.26,
+   "ust": 0.32,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "06-19",
+   "donem_bitis": "06-19",
+   "alt": 0.52,
+   "ust": 0.58,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "06-29",
+   "donem_bitis": "06-29",
+   "alt": 0.74,
+   "ust": 0.8,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "07-07",
+   "donem_bitis": "07-07",
+   "alt": 0.81,
+   "ust": 0.87,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "07-19",
+   "donem_bitis": "07-19",
+   "alt": 0.75,
+   "ust": 0.81,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "08-01",
+   "donem_bitis": "08-01",
+   "alt": 0.64,
+   "ust": 0.7,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "08-13",
+   "donem_bitis": "08-13",
+   "alt": 0.69,
+   "ust": 0.75,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "08-28",
+   "donem_bitis": "08-28",
+   "alt": 0.66,
+   "ust": 0.72,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "09-07",
+   "donem_bitis": "09-07",
+   "alt": 0.58,
+   "ust": 0.64,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "09-17",
+   "donem_bitis": "09-17",
+   "alt": 0.5,
+   "ust": 0.56,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "10-02",
+   "donem_bitis": "10-02",
+   "alt": 0.41,
+   "ust": 0.47,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": "10-20",
+   "donem_bitis": "10-20",
+   "alt": 0.08,
+   "ust": 0.14,
+   "durum": "referans_egri",
+   "kaynak": "Torunlar, Tuğaç, Duyan 2021, Karapınar 2019, Şekil 3 (grafikten okuma, ±0,03) https://dergipark.org.tr/en/download/article-file/1751788",
+   "kaynak_donemi": "2019",
+   "kanit": "A-K",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "07-01",
+   "donem_bitis": "07-31",
+   "alt": null,
+   "ust": 0,
+   "durum": "kuru",
+   "kaynak": "Mimić vd. 2022, Sırbistan 2017-2020 https://doi.org/10.3390/atmos13111880",
+   "kaynak_donemi": "2017-2020",
+   "kanit": "A-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "07-01",
+   "donem_bitis": "07-31",
+   "alt": 0,
+   "ust": 0.1,
+   "durum": "dusuk_nem",
+   "kaynak": "Mimić vd. 2022, Sırbistan 2017-2020 https://doi.org/10.3390/atmos13111880",
+   "kaynak_donemi": "2017-2020",
+   "kanit": "A-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "07-01",
+   "donem_bitis": "07-31",
+   "alt": 0.1,
+   "ust": 0.2,
+   "durum": "dusuk_nem",
+   "kaynak": "Mimić vd. 2022, Sırbistan 2017-2020 https://doi.org/10.3390/atmos13111880",
+   "kaynak_donemi": "2017-2020",
+   "kanit": "A-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "07-01",
+   "donem_bitis": "07-31",
+   "alt": 0.2,
+   "ust": 0.3,
+   "durum": "orta_nem",
+   "kaynak": "Mimić vd. 2022, Sırbistan 2017-2020 https://doi.org/10.3390/atmos13111880",
+   "kaynak_donemi": "2017-2020",
+   "kanit": "A-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "07-01",
+   "donem_bitis": "07-31",
+   "alt": 0.3,
+   "ust": 0.4,
+   "durum": "orta_nem",
+   "kaynak": "Mimić vd. 2022, Sırbistan 2017-2020 https://doi.org/10.3390/atmos13111880",
+   "kaynak_donemi": "2017-2020",
+   "kanit": "A-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": "07-01",
+   "donem_bitis": "07-31",
+   "alt": 0.4,
+   "ust": null,
+   "durum": "yuksek_nem",
+   "kaynak": "Mimić vd. 2022, Sırbistan 2017-2020 https://doi.org/10.3390/atmos13111880",
+   "kaynak_donemi": "2017-2020",
+   "kanit": "A-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "07-01",
+   "donem_bitis": "07-31",
+   "alt": null,
+   "ust": 0,
+   "durum": "kuru",
+   "kaynak": "Mimić vd. 2022, Sırbistan 2017-2020 https://doi.org/10.3390/atmos13111880",
+   "kaynak_donemi": "2017-2020",
+   "kanit": "A-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "07-01",
+   "donem_bitis": "07-31",
+   "alt": 0,
+   "ust": 0.1,
+   "durum": "dusuk_nem",
+   "kaynak": "Mimić vd. 2022, Sırbistan 2017-2020 https://doi.org/10.3390/atmos13111880",
+   "kaynak_donemi": "2017-2020",
+   "kanit": "A-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "07-01",
+   "donem_bitis": "07-31",
+   "alt": 0.1,
+   "ust": 0.2,
+   "durum": "dusuk_nem",
+   "kaynak": "Mimić vd. 2022, Sırbistan 2017-2020 https://doi.org/10.3390/atmos13111880",
+   "kaynak_donemi": "2017-2020",
+   "kanit": "A-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "07-01",
+   "donem_bitis": "07-31",
+   "alt": 0.2,
+   "ust": 0.3,
+   "durum": "orta_nem",
+   "kaynak": "Mimić vd. 2022, Sırbistan 2017-2020 https://doi.org/10.3390/atmos13111880",
+   "kaynak_donemi": "2017-2020",
+   "kanit": "A-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "07-01",
+   "donem_bitis": "07-31",
+   "alt": 0.3,
+   "ust": 0.4,
+   "durum": "orta_nem",
+   "kaynak": "Mimić vd. 2022, Sırbistan 2017-2020 https://doi.org/10.3390/atmos13111880",
+   "kaynak_donemi": "2017-2020",
+   "kanit": "A-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": "07-01",
+   "donem_bitis": "07-31",
+   "alt": 0.4,
+   "ust": null,
+   "durum": "yuksek_nem",
+   "kaynak": "Mimić vd. 2022, Sırbistan 2017-2020 https://doi.org/10.3390/atmos13111880",
+   "kaynak_donemi": "2017-2020",
+   "kanit": "A-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "genel",
+   "donem_baslangic": "01-01",
+   "donem_bitis": "12-31",
+   "alt": null,
+   "ust": 0.25,
+   "durum": "ciplak_toprak",
+   "kaynak": "Dvorakova vd. 2021, Belçika https://doi.org/10.3390/rs13091791",
+   "kaynak_donemi": "2021 yayını",
+   "kanit": "B-D",
+   "tur": "literatur"
+  },
+  {
+   "indeks_id": "ndvi_tepe",
+   "urun_id": "genel",
+   "donem_baslangic": "04-01",
+   "donem_bitis": "09-30",
+   "alt": null,
+   "ust": 0.3,
+   "durum": "bos_ya_da_cok_zayif",
+   "kaynak": "Yaşar, Yağcı 2023, Yozgat 2021 https://doi.org/10.29128/geomatik.1210252",
+   "kaynak_donemi": "2021",
+   "kanit": "proje",
+   "tur": "proje_onerisi"
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "bugday",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  },
+  {
+   "indeks_id": "ndre",
+   "urun_id": "bugday",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "arpa",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  },
+  {
+   "indeks_id": "ndre",
+   "urun_id": "arpa",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "misir_dane",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  },
+  {
+   "indeks_id": "ndre",
+   "urun_id": "misir_dane",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "aycicegi",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  },
+  {
+   "indeks_id": "ndre",
+   "urun_id": "aycicegi",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  },
+  {
+   "indeks_id": "ndvi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  },
+  {
+   "indeks_id": "ndre",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "bugday",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "arpa",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  },
+  {
+   "indeks_id": "ndmi",
+   "urun_id": "seker_pancari",
+   "donem_baslangic": null,
+   "donem_bitis": null,
+   "alt": null,
+   "ust": null,
+   "durum": "esik_bulunamadi",
+   "kaynak": null,
+   "kaynak_donemi": null,
+   "kanit": "C",
+   "tur": null
+  }
+ ]
+}
